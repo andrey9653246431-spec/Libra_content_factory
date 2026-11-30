@@ -283,6 +283,12 @@
       "slot": "evening",
       "rubric": "venus",
       "title": "Совет Венеры на 29 ноября"
+    },
+    {
+      "date": "2026-11-30",
+      "slot": "morning",
+      "rubric": "forecast",
+      "title": "Астропрогноз для Весов на 30 ноября"
     }
   ]
 }
