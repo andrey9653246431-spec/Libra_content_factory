@@ -297,6 +297,12 @@
       "slot": "evening",
       "rubric": "month_love",
       "title": "Любовь Весов на декабрь"
+    },
+    {
+      "date": "2026-12-01",
+      "slot": "morning",
+      "rubric": "forecast",
+      "title": "Астропрогноз для Весов на 1 декабря"
     }
   ]
 }
