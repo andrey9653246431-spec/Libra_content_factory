@@ -10,7 +10,8 @@
     "XXI_WORLD",
     "XVII_STAR",
     "I_MAGICIAN",
-    "II_HIGH_PRIESTESS"
+    "II_HIGH_PRIESTESS",
+    "NINE_PENTACLES"
   ],
   "used_compat": [
     "Скорпион"
@@ -303,6 +304,12 @@
       "slot": "morning",
       "rubric": "forecast",
       "title": "Астропрогноз для Весов на 1 декабря"
+    },
+    {
+      "date": "2026-12-01",
+      "slot": "evening",
+      "rubric": "tarot",
+      "title": "Карта дня: IX • Девятка Пентаклей"
     }
   ]
 }
