@@ -310,6 +310,12 @@
       "slot": "evening",
       "rubric": "tarot",
       "title": "Карта дня: IX • Девятка Пентаклей"
+    },
+    {
+      "date": "2026-12-02",
+      "slot": "morning",
+      "rubric": "forecast",
+      "title": "Астропрогноз для Весов на 2 декабря"
     }
   ]
 }
