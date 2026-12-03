@@ -328,6 +328,12 @@
       "slot": "morning",
       "rubric": "forecast",
       "title": "Астропрогноз для Весов на 3 декабря"
+    },
+    {
+      "date": "2026-12-03",
+      "slot": "evening",
+      "rubric": "pulse",
+      "title": "Весы за 15 секунд: пауза"
     }
   ]
 }
