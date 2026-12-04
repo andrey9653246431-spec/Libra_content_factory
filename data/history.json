@@ -11,7 +11,8 @@
     "XVII_STAR",
     "I_MAGICIAN",
     "II_HIGH_PRIESTESS",
-    "NINE_PENTACLES"
+    "NINE_PENTACLES",
+    "TWO_CUPS"
   ],
   "used_compat": [
     "Скорпион"
@@ -340,6 +341,12 @@
       "slot": "morning",
       "rubric": "forecast",
       "title": "Астропрогноз для Весов на 4 декабря"
+    },
+    {
+      "date": "2026-12-04",
+      "slot": "evening",
+      "rubric": "tarot",
+      "title": "Карта дня: II • Двойка Кубков"
     }
   ]
 }
