@@ -334,6 +334,12 @@
       "slot": "evening",
       "rubric": "pulse",
       "title": "Весы за 15 секунд: пауза"
+    },
+    {
+      "date": "2026-12-04",
+      "slot": "morning",
+      "rubric": "forecast",
+      "title": "Астропрогноз для Весов на 4 декабря"
     }
   ]
 }
