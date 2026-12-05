@@ -347,6 +347,12 @@
       "slot": "evening",
       "rubric": "tarot",
       "title": "Карта дня: II • Двойка Кубков"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "morning",
+      "rubric": "forecast",
+      "title": "Астропрогноз для Весов на 5 декабря"
     }
   ]
 }
