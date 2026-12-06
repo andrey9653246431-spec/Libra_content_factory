@@ -365,6 +365,12 @@
       "slot": "morning",
       "rubric": "forecast",
       "title": "Астропрогноз для Весов на 6 декабря"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "evening",
+      "rubric": "venus",
+      "title": "Совет Венеры на 6 декабря"
     }
   ]
 }
