@@ -22,12 +22,6 @@
       "date": "2026-11-11",
       "slot": "day",
       "rubric": "tarot",
-      "title": "Карта дня: III • Императрица"
-    },
-    {
-      "date": "2026-11-11",
-      "slot": "day",
-      "rubric": "tarot",
       "title": "Карта дня: IV • Четвёрка Жезлов"
     },
     {
@@ -377,6 +371,12 @@
       "slot": "evening",
       "rubric": "pulse",
       "title": "Весы за 15 секунд: пауза"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "morning",
+      "rubric": "forecast",
+      "title": "Астропрогноз для Весов на 8 декабря"
     }
   ]
 }
