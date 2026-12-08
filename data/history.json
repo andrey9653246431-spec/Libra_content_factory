@@ -12,18 +12,13 @@
     "I_MAGICIAN",
     "II_HIGH_PRIESTESS",
     "NINE_PENTACLES",
-    "TWO_CUPS"
+    "TWO_CUPS",
+    "THREE_PENTACLES"
   ],
   "used_compat": [
     "Скорпион"
   ],
   "posts": [
-    {
-      "date": "2026-11-11",
-      "slot": "day",
-      "rubric": "tarot",
-      "title": "Карта дня: IV • Четвёрка Жезлов"
-    },
     {
       "date": "2026-11-11",
       "slot": "evening",
@@ -377,6 +372,12 @@
       "slot": "morning",
       "rubric": "forecast",
       "title": "Астропрогноз для Весов на 8 декабря"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "evening",
+      "rubric": "tarot",
+      "title": "Карта дня: III • Тройка Пентаклей"
     }
   ]
 }
