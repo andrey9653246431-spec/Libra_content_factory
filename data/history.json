@@ -21,12 +21,6 @@
   "posts": [
     {
       "date": "2026-11-11",
-      "slot": "evening",
-      "rubric": "venus",
-      "title": "Совет Венеры на 11 ноября"
-    },
-    {
-      "date": "2026-11-11",
       "slot": "day",
       "rubric": "tarot",
       "title": "Карта дня: ♔ • Король Кубков"
@@ -378,6 +372,12 @@
       "slot": "evening",
       "rubric": "tarot",
       "title": "Карта дня: III • Тройка Пентаклей"
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "morning",
+      "rubric": "forecast",
+      "title": "Астропрогноз для Весов на 9 декабря"
     }
   ]
 }
