@@ -23,12 +23,6 @@
       "date": "2026-11-11",
       "slot": "day",
       "rubric": "tarot",
-      "title": "Карта дня: XIX • Солнце"
-    },
-    {
-      "date": "2026-11-11",
-      "slot": "day",
-      "rubric": "tarot",
       "title": "Карта дня: XIV • Умеренность"
     },
     {
@@ -378,6 +372,12 @@
       "slot": "evening",
       "rubric": "quiz",
       "title": "Тест: какой вы Весы? (Весы-Бунтарь)"
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "morning",
+      "rubric": "forecast",
+      "title": "Астропрогноз для Весов на 10 декабря"
     }
   ]
 }
