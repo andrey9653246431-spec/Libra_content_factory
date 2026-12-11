@@ -1,6 +1,5 @@
 {
   "used_tarot": [
-    "VIII_STRENGTH",
     "III_EMPRESS",
     "FOUR_WANDS",
     "KING_CUPS",
@@ -13,18 +12,13 @@
     "II_HIGH_PRIESTESS",
     "NINE_PENTACLES",
     "TWO_CUPS",
-    "THREE_PENTACLES"
+    "THREE_PENTACLES",
+    "ACE_PENTACLES"
   ],
   "used_compat": [
     "Скорпион"
   ],
   "posts": [
-    {
-      "date": "2026-11-11",
-      "slot": "evening",
-      "rubric": "quiz",
-      "title": "Тест: какой вы Весы? (Весы-Дипломат)"
-    },
     {
       "date": "2026-11-12",
       "slot": "evening",
@@ -378,6 +372,12 @@
       "slot": "morning",
       "rubric": "forecast",
       "title": "Астропрогноз для Весов на 11 декабря"
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "evening",
+      "rubric": "tarot",
+      "title": "Карта дня: I • Туз Пентаклей"
     }
   ]
 }
