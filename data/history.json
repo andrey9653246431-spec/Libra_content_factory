@@ -21,12 +21,6 @@
   "posts": [
     {
       "date": "2026-11-11",
-      "slot": "pulse",
-      "rubric": "pulse",
-      "title": "Весы за 15 секунд: старт"
-    },
-    {
-      "date": "2026-11-11",
       "slot": "evening",
       "rubric": "quiz",
       "title": "Тест: какой вы Весы? (Весы-Дипломат)"
@@ -378,6 +372,12 @@
       "slot": "evening",
       "rubric": "pulse",
       "title": "Весы за 15 секунд: освобождение"
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "morning",
+      "rubric": "forecast",
+      "title": "Астропрогноз для Весов на 11 декабря"
     }
   ]
 }
