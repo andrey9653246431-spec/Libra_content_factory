@@ -21,12 +21,6 @@
   "posts": [
     {
       "date": "2026-11-13",
-      "slot": "morning",
-      "rubric": "forecast",
-      "title": "Астропрогноз для Весов на 13 ноября"
-    },
-    {
-      "date": "2026-11-13",
       "slot": "evening",
       "rubric": "tarot",
       "title": "Карта дня: VI • Влюблённые"
@@ -378,6 +372,12 @@
       "slot": "evening",
       "rubric": "venus",
       "title": "Совет Венеры на 13 декабря"
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "morning",
+      "rubric": "forecast",
+      "title": "Астропрогноз для Весов на 14 декабря"
     }
   ]
 }
