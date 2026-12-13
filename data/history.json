@@ -20,12 +20,6 @@
   ],
   "posts": [
     {
-      "date": "2026-11-12",
-      "slot": "evening",
-      "rubric": "pulse",
-      "title": "Весы за 15 секунд: деньги"
-    },
-    {
       "date": "2026-11-13",
       "slot": "morning",
       "rubric": "forecast",
@@ -378,6 +372,12 @@
       "slot": "morning",
       "rubric": "forecast",
       "title": "Астропрогноз для Весов на 13 декабря"
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "evening",
+      "rubric": "venus",
+      "title": "Совет Венеры на 13 декабря"
     }
   ]
 }
