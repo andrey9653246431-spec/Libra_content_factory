@@ -20,12 +20,6 @@
   ],
   "posts": [
     {
-      "date": "2026-11-13",
-      "slot": "evening",
-      "rubric": "tarot",
-      "title": "Карта дня: VI • Влюблённые"
-    },
-    {
       "date": "2026-11-14",
       "slot": "morning",
       "rubric": "forecast",
@@ -378,6 +372,12 @@
       "slot": "morning",
       "rubric": "forecast",
       "title": "Астропрогноз для Весов на 14 декабря"
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "evening",
+      "rubric": "pulse",
+      "title": "Весы за 15 секунд: старт"
     }
   ]
 }
