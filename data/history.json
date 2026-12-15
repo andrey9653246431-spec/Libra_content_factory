@@ -1,6 +1,5 @@
 {
   "used_tarot": [
-    "III_EMPRESS",
     "FOUR_WANDS",
     "KING_CUPS",
     "XIX_SUN",
@@ -13,18 +12,13 @@
     "NINE_PENTACLES",
     "TWO_CUPS",
     "THREE_PENTACLES",
-    "ACE_PENTACLES"
+    "ACE_PENTACLES",
+    "XI_JUSTICE"
   ],
   "used_compat": [
     "Скорпион"
   ],
   "posts": [
-    {
-      "date": "2026-11-14",
-      "slot": "evening",
-      "rubric": "week_ahead",
-      "title": "Фокус Весов на новую неделю"
-    },
     {
       "date": "2026-11-15",
       "slot": "morning",
@@ -378,6 +372,12 @@
       "slot": "morning",
       "rubric": "forecast",
       "title": "Астропрогноз для Весов на 15 декабря"
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "evening",
+      "rubric": "tarot",
+      "title": "Карта дня: XI • Справедливость"
     }
   ]
 }
