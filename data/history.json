@@ -21,12 +21,6 @@
   "posts": [
     {
       "date": "2026-11-15",
-      "slot": "morning",
-      "rubric": "forecast",
-      "title": "Астропрогноз для Весов на 15 ноября"
-    },
-    {
-      "date": "2026-11-15",
       "slot": "evening",
       "rubric": "venus",
       "title": "Совет Венеры на 15 ноября"
@@ -378,6 +372,12 @@
       "slot": "evening",
       "rubric": "tarot",
       "title": "Карта дня: XI • Справедливость"
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "morning",
+      "rubric": "forecast",
+      "title": "Астропрогноз для Весов на 16 декабря"
     }
   ]
 }
