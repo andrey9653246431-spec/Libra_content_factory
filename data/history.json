@@ -1,6 +1,5 @@
 {
   "used_tarot": [
-    "FOUR_WANDS",
     "KING_CUPS",
     "XIX_SUN",
     "XIV_TEMPERANCE",
@@ -13,18 +12,13 @@
     "TWO_CUPS",
     "THREE_PENTACLES",
     "ACE_PENTACLES",
-    "XI_JUSTICE"
+    "XI_JUSTICE",
+    "ACE_CUPS"
   ],
   "used_compat": [
     "Скорпион"
   ],
   "posts": [
-    {
-      "date": "2026-11-17",
-      "slot": "morning",
-      "rubric": "forecast",
-      "title": "Астропрогноз для Весов на 17 ноября"
-    },
     {
       "date": "2026-11-17",
       "slot": "evening",
@@ -378,6 +372,12 @@
       "slot": "morning",
       "rubric": "forecast",
       "title": "Астропрогноз для Весов на 17 декабря"
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "evening",
+      "rubric": "tarot",
+      "title": "Карта дня: I • Туз Кубков"
     }
   ]
 }
