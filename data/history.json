@@ -20,12 +20,6 @@
   ],
   "posts": [
     {
-      "date": "2026-11-19",
-      "slot": "evening",
-      "rubric": "pulse",
-      "title": "Весы за 15 секунд: границы"
-    },
-    {
       "date": "2026-11-20",
       "slot": "morning",
       "rubric": "forecast",
@@ -378,6 +372,12 @@
       "slot": "morning",
       "rubric": "forecast",
       "title": "Астропрогноз для Весов на 20 декабря"
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "evening",
+      "rubric": "venus",
+      "title": "Совет Венеры на 20 декабря"
     }
   ]
 }
