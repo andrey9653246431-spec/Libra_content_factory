@@ -21,12 +21,6 @@
   "posts": [
     {
       "date": "2026-11-19",
-      "slot": "morning",
-      "rubric": "forecast",
-      "title": "Астропрогноз для Весов на 19 ноября"
-    },
-    {
-      "date": "2026-11-19",
       "slot": "evening",
       "rubric": "pulse",
       "title": "Весы за 15 секунд: границы"
@@ -378,6 +372,12 @@
       "slot": "morning",
       "rubric": "forecast",
       "title": "Астропрогноз для Весов на 19 декабря"
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "morning",
+      "rubric": "forecast",
+      "title": "Астропрогноз для Весов на 20 декабря"
     }
   ]
 }
