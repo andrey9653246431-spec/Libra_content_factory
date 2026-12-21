@@ -1,6 +1,5 @@
 {
   "used_tarot": [
-    "KING_CUPS",
     "XIX_SUN",
     "XIV_TEMPERANCE",
     "VI_LOVERS",
@@ -13,18 +12,13 @@
     "THREE_PENTACLES",
     "ACE_PENTACLES",
     "XI_JUSTICE",
-    "ACE_CUPS"
+    "ACE_CUPS",
+    "QUEEN_SWORDS"
   ],
   "used_compat": [
     "Скорпион"
   ],
   "posts": [
-    {
-      "date": "2026-11-20",
-      "slot": "evening",
-      "rubric": "tarot",
-      "title": "Карта дня: XVII • Звезда"
-    },
     {
       "date": "2026-11-21",
       "slot": "morning",
@@ -378,6 +372,12 @@
       "slot": "morning",
       "rubric": "forecast",
       "title": "Астропрогноз для Весов на 21 декабря"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "evening",
+      "rubric": "tarot",
+      "title": "Карта дня: ♕ • Королева Мечей"
     }
   ]
 }
