@@ -21,12 +21,6 @@
   "posts": [
     {
       "date": "2026-11-22",
-      "slot": "morning",
-      "rubric": "forecast",
-      "title": "Астропрогноз для Весов на 22 ноября"
-    },
-    {
-      "date": "2026-11-22",
       "slot": "evening",
       "rubric": "venus",
       "title": "Совет Венеры на 22 ноября"
@@ -378,6 +372,12 @@
       "slot": "evening",
       "rubric": "quiz",
       "title": "Тест: какой вы Весы? (Весы-Эстет)"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "evening",
+      "rubric": "pulse",
+      "title": "Весы за 15 секунд: эстетика"
     }
   ]
 }
