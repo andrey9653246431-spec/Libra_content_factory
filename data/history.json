@@ -21,12 +21,6 @@
   "posts": [
     {
       "date": "2026-11-24",
-      "slot": "morning",
-      "rubric": "forecast",
-      "title": "Астропрогноз для Весов на 24 ноября"
-    },
-    {
-      "date": "2026-11-24",
       "slot": "evening",
       "rubric": "tarot",
       "title": "Карта дня: I • Маг"
@@ -378,6 +372,12 @@
       "slot": "morning",
       "rubric": "forecast",
       "title": "Астропрогноз для Весов на 25 декабря"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "evening",
+      "rubric": "week_ahead",
+      "title": "Фокус Весов на новую неделю"
     }
   ]
 }
