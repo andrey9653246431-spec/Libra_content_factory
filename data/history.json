@@ -20,12 +20,6 @@
   ],
   "posts": [
     {
-      "date": "2026-11-23",
-      "slot": "evening",
-      "rubric": "pulse",
-      "title": "Весы за 15 секунд: границы"
-    },
-    {
       "date": "2026-11-24",
       "slot": "morning",
       "rubric": "forecast",
@@ -378,6 +372,12 @@
       "slot": "evening",
       "rubric": "tarot",
       "title": "Карта дня: X • Десятка Кубков"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "morning",
+      "rubric": "forecast",
+      "title": "Астропрогноз для Весов на 25 декабря"
     }
   ]
 }
