@@ -20,12 +20,6 @@
   ],
   "posts": [
     {
-      "date": "2026-11-24",
-      "slot": "evening",
-      "rubric": "tarot",
-      "title": "Карта дня: I • Маг"
-    },
-    {
       "date": "2026-11-25",
       "slot": "morning",
       "rubric": "forecast",
@@ -378,6 +372,12 @@
       "slot": "evening",
       "rubric": "week_ahead",
       "title": "Фокус Весов на новую неделю"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "morning",
+      "rubric": "forecast",
+      "title": "Астропрогноз для Весов на 26 декабря"
     }
   ]
 }
