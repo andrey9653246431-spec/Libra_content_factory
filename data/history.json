@@ -21,12 +21,6 @@
   "posts": [
     {
       "date": "2026-11-28",
-      "slot": "morning",
-      "rubric": "forecast",
-      "title": "Астропрогноз для Весов на 28 ноября"
-    },
-    {
-      "date": "2026-11-28",
       "slot": "evening",
       "rubric": "week_ahead",
       "title": "Фокус Весов на новую неделю"
@@ -378,6 +372,12 @@
       "slot": "evening",
       "rubric": "quiz",
       "title": "Тест: какой вы Весы? (Весы-Бунтарь)"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "morning",
+      "rubric": "forecast",
+      "title": "Астропрогноз для Весов на 30 декабря"
     }
   ]
 }
