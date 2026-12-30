@@ -16,15 +16,10 @@
     "KNIGHT_WANDS"
   ],
   "used_compat": [
-    "Скорпион"
+    "Скорпион",
+    "Рыбы"
   ],
   "posts": [
-    {
-      "date": "2026-11-28",
-      "slot": "evening",
-      "rubric": "week_ahead",
-      "title": "Фокус Весов на новую неделю"
-    },
     {
       "date": "2026-11-29",
       "slot": "morning",
@@ -378,6 +373,12 @@
       "slot": "morning",
       "rubric": "forecast",
       "title": "Астропрогноз для Весов на 30 декабря"
+    },
+    {
+      "date": "2026-12-31",
+      "slot": "evening",
+      "rubric": "month_love",
+      "title": "Любовь Весов на январь"
     }
   ]
 }
