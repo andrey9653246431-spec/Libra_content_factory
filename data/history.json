@@ -1,6 +1,5 @@
 {
   "used_tarot": [
-    "VI_LOVERS",
     "XXI_WORLD",
     "XVII_STAR",
     "I_MAGICIAN",
@@ -13,19 +12,14 @@
     "ACE_CUPS",
     "QUEEN_SWORDS",
     "TEN_CUPS",
-    "KNIGHT_WANDS"
+    "KNIGHT_WANDS",
+    "KING_CUPS"
   ],
   "used_compat": [
     "Скорпион",
     "Рыбы"
   ],
   "posts": [
-    {
-      "date": "2026-11-29",
-      "slot": "evening",
-      "rubric": "venus",
-      "title": "Совет Венеры на 29 ноября"
-    },
     {
       "date": "2026-11-30",
       "slot": "morning",
@@ -379,6 +373,12 @@
       "slot": "morning",
       "rubric": "forecast",
       "title": "Астропрогноз для Весов на 31 декабря"
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "evening",
+      "rubric": "tarot",
+      "title": "Карта дня: ♔ • Король Кубков"
     }
   ]
 }
