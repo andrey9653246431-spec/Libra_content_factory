@@ -22,12 +22,6 @@
   "posts": [
     {
       "date": "2026-11-29",
-      "slot": "morning",
-      "rubric": "forecast",
-      "title": "Астропрогноз для Весов на 29 ноября"
-    },
-    {
-      "date": "2026-11-29",
       "slot": "evening",
       "rubric": "venus",
       "title": "Совет Венеры на 29 ноября"
@@ -379,6 +373,12 @@
       "slot": "evening",
       "rubric": "month_love",
       "title": "Любовь Весов на январь"
+    },
+    {
+      "date": "2026-12-31",
+      "slot": "morning",
+      "rubric": "forecast",
+      "title": "Астропрогноз для Весов на 31 декабря"
     }
   ]
 }
