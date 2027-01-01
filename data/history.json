@@ -22,12 +22,6 @@
   "posts": [
     {
       "date": "2026-11-30",
-      "slot": "morning",
-      "rubric": "forecast",
-      "title": "Астропрогноз для Весов на 30 ноября"
-    },
-    {
-      "date": "2026-11-30",
       "slot": "evening",
       "rubric": "month_love",
       "title": "Любовь Весов на декабрь"
@@ -379,6 +373,12 @@
       "slot": "evening",
       "rubric": "tarot",
       "title": "Карта дня: ♔ • Король Кубков"
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "morning",
+      "rubric": "forecast",
+      "title": "Астропрогноз для Весов на 1 января"
     }
   ]
 }
