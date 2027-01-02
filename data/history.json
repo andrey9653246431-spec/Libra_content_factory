@@ -22,12 +22,6 @@
   "posts": [
     {
       "date": "2026-12-01",
-      "slot": "morning",
-      "rubric": "forecast",
-      "title": "Астропрогноз для Весов на 1 декабря"
-    },
-    {
-      "date": "2026-12-01",
       "slot": "evening",
       "rubric": "tarot",
       "title": "Карта дня: IX • Девятка Пентаклей"
@@ -379,6 +373,12 @@
       "slot": "evening",
       "rubric": "week_ahead",
       "title": "Фокус Весов на новую неделю"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "morning",
+      "rubric": "forecast",
+      "title": "Астропрогноз для Весов на 2 января"
     }
   ]
 }
